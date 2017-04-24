@@ -1,7 +1,7 @@
-[Design Émergent](#emergent)
-[Contre-dispositif](#contre)
-[Communauté et Ermitage](#communaute)
-[Design politique](#politique)
+* [Design Émergent](#emergent)
+* [Contre-dispositif](#contre)
+* [Communauté et Ermitage](#communaute)
+* [Design politique](#politique)
 
 # <a name="emergent"></a>Design Émergent
 
