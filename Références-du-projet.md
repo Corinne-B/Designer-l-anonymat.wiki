@@ -1,3 +1,5 @@
+# Design Émergent
+
 * Line-Us
 http://www.line-us.com/
 ![Line-Us, projet d'un robot à dessiner](https://ksr-ugc.imgix.net/assets/015/309/460/8d65c4576042e58c834aa36d1098ceb6_original.gif?w=680&fit=max&v=1485547278&auto=format&gif-q=50&q=92&s=522ae970ffe2413c075680bda8b93876)
@@ -6,6 +8,7 @@ http://www.line-us.com/
 https://vimeo.com/139310263
 ![Nelson, Robot à dessiner](http://www.ecal.ch/download/webmedia/b0b6beb7ede811e0bf5024e48fa8ca90_th4.jpg/nelson-10586.jpg)
 
+# Contre-dispositif
 * Stanley Parable
 ![SPOIL](http://vignette1.wikia.nocookie.net/thestanleyparable/images/a/ad/LHrOq-1-.png/revision/latest?cb=20141229065255)
 
