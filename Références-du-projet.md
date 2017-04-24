@@ -15,3 +15,5 @@ https://vimeo.com/139310263
 * Ehtical Fan
 https://vimeo.com/116183361
 ![Ethical Thing, un ventilateur éthique](http://automato.farm/img//side.jpg)
+
+# Communauté et Ermitage
