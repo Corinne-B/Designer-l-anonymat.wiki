@@ -20,6 +20,9 @@ https://vimeo.com/116183361
 * Journey
 ![Journey, Expérience anonyme en coopération](http://thatgamecompany.com/wp-content/themes/thatgamecompany/_include/img/journey/journey-game-screenshot-12-b.jpg)
 
+* Space Team
+![Space Team, Jeux social sur outil portable](https://en.wikipedia.org/wiki/Spaceteam#/media/File:Spaceteam_multiplayer_mobile_game.jpg)
+
 # Design politique
 * disturb.io
 Elliot Lepers
