@@ -18,7 +18,7 @@ https://vimeo.com/116183361
 
 # Communauté et Ermitage
 * Journey
-http://thatgamecompany.com/wp-content/themes/thatgamecompany/_include/img/journey/journey-game-screenshot-12-b.jpg
+!(http://thatgamecompany.com/wp-content/themes/thatgamecompany/_include/img/journey/journey-game-screenshot-12-b.jpg)
 
 # Design politique
 * disturb.io
