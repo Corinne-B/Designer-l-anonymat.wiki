@@ -4,10 +4,11 @@ http://www.line-us.com/
 
 * Nelson
 https://vimeo.com/139310263
-![Nelson, robot "bras", programmable](http://www.maximecastel.li/content/1.projects/1.Nelson/Intro.jpg)
+![Nelson, Robot à dessiner](http://www.ecal.ch/download/webmedia/b0b6beb7ede811e0bf5024e48fa8ca90_th4.jpg/nelson-10586.jpg)
 
 * Stanley Parable
-
+![SPOIL](http://vignette1.wikia.nocookie.net/thestanleyparable/images/a/ad/LHrOq-1-.png/revision/latest?cb=20141229065255)
 
 * Ehtical Fan
 https://vimeo.com/116183361
+![Ethical Thing, un ventilateur éthique](http://automato.farm/img//side.jpg)
