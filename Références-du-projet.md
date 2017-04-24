@@ -21,10 +21,13 @@ https://vimeo.com/116183361
 ![Journey, Expérience anonyme en coopération](http://thatgamecompany.com/wp-content/themes/thatgamecompany/_include/img/journey/journey-game-screenshot-12-b.jpg)
 
 * Space Team
-https://www.youtube.com/watch?v=y3fsvKnIVJg
 ![Space Team, Jeux social sur outil portable](https://upload.wikimedia.org/wikipedia/commons/4/40/Spaceteam_multiplayer_mobile_game.jpg)
 
 # Design politique
 * disturb.io
 Elliot Lepers
 ![disturb.io, des liens pour perturber](http://img4.hostingpics.net/pics/179350disturb.jpg)
+
+* Politics of power
+http://automato.farm/portfolio/politics_of_power/
+![Politics of power](http://automato.farm/img//pop1a.jpg)
