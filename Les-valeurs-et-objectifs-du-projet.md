@@ -2,9 +2,7 @@
 
 > «Internet a un pouvoir extraordinairement libérateur pour tout le monde, des personnes issues de la communauté noire aux malvoyants. C'est peut-être la raison pour laquelle je suis très inquiet à propos des propositions draconiennes visant à instituer un permis "permis de conduire sur Internet" et à combattre l'anonymat. Outre leur côté peu pratique et inefficace, ces mesures pourraient avoir pour conséquence d'étiqueter les individus selon leur origine, réintroduisant ainsi tous ces marqueurs qu'Internet avait supprimés.»
 
-Aaron Swartz, _Celui qui pourrait changer le monde_,Paris, Éditions B42, 2017, p.26
-***
-
+Aaron Swartz, _Celui qui pourrait changer le monde_, Paris, Éditions B42, 2017, p.26
 
 Concevoir l'appareil permettant de faire la preuve des avantages de l'anonymat dans son design.
 Un appareil de communication —au sens de faire communauté— faisant la démonstration de l'intérêt de faire communauté anonyme et non selon des logiques d'identification.
