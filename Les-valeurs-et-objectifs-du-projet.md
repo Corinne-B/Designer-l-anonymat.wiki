@@ -4,6 +4,7 @@
 
 Aaron Swartz, _Celui qui pourrait changer le monde_, Paris, Éditions B42, 2017, p.26
 
+
 Concevoir l'appareil permettant de faire la preuve des avantages de l'anonymat dans son design.
 Un appareil de communication —au sens de faire communauté— faisant la démonstration de l'intérêt de faire communauté anonyme et non selon des logiques d'identification.
 
