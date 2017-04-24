@@ -17,6 +17,8 @@ https://vimeo.com/116183361
 ![Ethical Thing, un ventilateur éthique](http://automato.farm/img//side.jpg)
 
 # Communauté et Ermitage
+* Journey
+http://thatgamecompany.com/wp-content/themes/thatgamecompany/_include/img/journey/journey-game-screenshot-12-b.jpg
 
 # Design politique
 * disturb.io
