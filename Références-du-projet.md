@@ -28,6 +28,10 @@ https://vimeo.com/116183361
 * Space Team
 ![Space Team, Jeux social sur outil portable](https://upload.wikimedia.org/wikipedia/commons/4/40/Spaceteam_multiplayer_mobile_game.jpg)
 
+* Mastodon https://mastodon.social/about
+![Mastodon, réseau social alternatif à Twitter](https://camo.githubusercontent.com/1af344da8b726241fb81c6a85aa8773e4f75a5e1/68747470733a2f2f692e696d6775722e636f6d2f543271355636352e706e67)
+
+
 # <a name="politique"></a>Design politique
 * disturb.io
 Elliot Lepers
