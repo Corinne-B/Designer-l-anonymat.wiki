@@ -1,1 +1,1 @@
-Welcome to the Designer l'anonymat wiki!
+Ici vous retrouverez toutes les réflexions relatives au projet.
