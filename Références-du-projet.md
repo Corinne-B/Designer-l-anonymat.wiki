@@ -22,6 +22,10 @@ https://vimeo.com/139310263
 https://vimeo.com/116183361
 ![Ethical Thing, un ventilateur éthique](http://automato.farm/img//side.jpg)
 
+* Papers Please
+http://papersplea.se/
+![Papers Please](http://papersplea.se/img/Shot05-Brothel.png)
+
 # <a name="communaute"></a>Communauté et Ermitage
 * Journey
 http://thatgamecompany.com/games/journey/
