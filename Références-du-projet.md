@@ -1,8 +1,9 @@
 * [Organismes](#organismes)
-* [Design Émergent](#emergent)
+* [Design émergent](#emergent)
 * [Contre-dispositif](#contre)
-* [Communauté et Ermitage](#communaute)
+* [Communauté et ermitage](#communaute)
 * [Design politique](#politique)
+* [Design critique](#critique)
 * [Problématique des données personelles](#data)
 
 # <a name="organismes"></a>Organismes
@@ -47,7 +48,6 @@ http://spaceteam.ca/
 http://www.creativeapplications.net/games/current-times-workification-of-computer-games/
 ![Current Times](http://www.creativeapplications.net/wp-content/uploads/2016/03/1.jpg)
 
-
 # <a name="politique"></a>Design politique
 * disturb.io
 Elliot Lepers
@@ -57,7 +57,16 @@ Elliot Lepers
 http://automato.farm/portfolio/politics_of_power/
 ![Politics of power](http://automato.farm/img//pop1a.jpg)
 
-# <a name="data"></a>Problématique des données personelles
+# <a name="critique"></a>Design critique
+* Sensible Data 
+http://martinhertig.ch/sensible-data/
+![Sensible Data](http://i1.wp.com/martinhertig.ch/wp-content/uploads/2015/09/2.jpg)
+
+* Tracking Transience
+http://elahi.umd.edu/track/
+![Tracking Transience](http://www.creative-capital.org/content/files/projectsamplessubmitted/73/elahi_tt_screenshot_sf.jpg)
+
+# <a name="data"></a>Problématique des données personnelles
 * Datak
 https://www.datak.ch/#/start
 ![Datak](http://www.numerama.com/content/uploads/2017/01/datak-partie.jpg)
