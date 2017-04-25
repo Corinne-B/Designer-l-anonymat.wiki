@@ -2,6 +2,7 @@
 * [Contre-dispositif](#contre)
 * [Communauté et Ermitage](#communaute)
 * [Design politique](#politique)
+* [Problématique des données personelles](#data)
 
 # <a name="emergent"></a>Design Émergent
 
@@ -42,3 +43,8 @@ Elliot Lepers
 * Politics of power
 http://automato.farm/portfolio/politics_of_power/
 ![Politics of power](http://automato.farm/img//pop1a.jpg)
+
+# <a name="data"></a>Problématique des données personelles
+* Datak
+https://www.datak.ch/#/start
+![Datak](http://www.numerama.com/content/uploads/2017/01/datak-partie.jpg)
