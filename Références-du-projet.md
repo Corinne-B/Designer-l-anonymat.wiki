@@ -1,8 +1,13 @@
+* [Organismes](#organismes)
 * [Design Émergent](#emergent)
 * [Contre-dispositif](#contre)
 * [Communauté et Ermitage](#communaute)
 * [Design politique](#politique)
 * [Problématique des données personelles](#data)
+
+# <a name="organismes"></a>Organismes
+* Association Entropie https://www.asso-entropie.fr/fr/
+* Pas Sage en Seine https://passageenseine.fr/
 
 # <a name="emergent"></a>Design Émergent
 
