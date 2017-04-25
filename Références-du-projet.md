@@ -48,3 +48,6 @@ http://automato.farm/portfolio/politics_of_power/
 * Datak
 https://www.datak.ch/#/start
 ![Datak](http://www.numerama.com/content/uploads/2017/01/datak-partie.jpg)
+
+* Do not track https://donottrack-doc.com/fr/
+![Do not track](http://www.sunnysideofthedoc.com/wp-content/uploads/2016/02/donottrack7.png)
