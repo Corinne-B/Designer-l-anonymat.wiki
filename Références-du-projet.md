@@ -32,7 +32,7 @@ https://vimeo.com/116183361
 http://papersplea.se/
 ![Papers Please](http://papersplea.se/img/Shot05-Brothel.png)
 
-*Fidget Cube
+* Fidget Cube
 https://www.thefidgetcube.co/
 ![Fidget Cube](http://cmzone.vzbqbxhynotw9ion96xv.netdna-cdn.com/wp-content/uploads/2016/09/Fidget-Cube-3.jpg)
 
