@@ -12,6 +12,7 @@ L'ensemble est diffusé sous le format open source, permettant tout à chacun de
 
 On pourrait imaginé déployer ce dispositif chez les Grands Voisins par exemple.
 
+![](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche.jpg)
 
 ### Jouer le méchant
 
