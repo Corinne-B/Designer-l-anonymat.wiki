@@ -32,6 +32,10 @@ https://vimeo.com/116183361
 http://papersplea.se/
 ![Papers Please](http://papersplea.se/img/Shot05-Brothel.png)
 
+*Fidget Cube
+https://www.thefidgetcube.co/
+![Fidget Cube](https://ksr-ugc.imgix.net/assets/013/545/183/7327a87fd1dd905a97a9fe87436e2bf4_original.jpg)
+
 # <a name="communaute"></a>Communauté et Ermitage
 * Journey
 http://thatgamecompany.com/games/journey/
