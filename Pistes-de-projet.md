@@ -14,6 +14,8 @@ On pourrait imaginé déployer ce dispositif chez les Grands Voisins par exemple
 
 ![](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche.jpg)
 
+![Affiche Interactive](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche_02.jpg)
+
 ### Jouer le méchant
 
 Un jeu dans lequel on incarne le méchant ou en tout cas, on met en avant nos pratiques d'identification et de surveillance.
