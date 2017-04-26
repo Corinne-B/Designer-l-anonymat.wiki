@@ -52,6 +52,10 @@ https://diasporafoundation.org/
 http://www.creativeapplications.net/games/current-times-workification-of-computer-games/
 ![Current Times](http://www.creativeapplications.net/wp-content/uploads/2016/03/1.jpg)
 
+* Twitch Play Pokemon
+http://www.theverge.com/2016/7/12/12167120/twitch-plays-pokemon-go-stream
+![Twitch Play Pokemon](https://static1.gamespot.com/uploads/original/123/1239113/3093693-plays.jpg)
+
 # <a name="politique"></a>Design politique
 * disturb.io
 Elliot Lepers
