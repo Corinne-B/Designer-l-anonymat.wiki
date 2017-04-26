@@ -34,7 +34,7 @@ http://papersplea.se/
 
 *Fidget Cube
 https://www.thefidgetcube.co/
-![Fidget Cube](https://ksr-ugc.imgix.net/assets/013/545/183/7327a87fd1dd905a97a9fe87436e2bf4_original.jpg)
+![Fidget Cube](http://cmzone.vzbqbxhynotw9ion96xv.netdna-cdn.com/wp-content/uploads/2016/09/Fidget-Cube-3.jpg)
 
 # <a name="communaute"></a>Communauté et Ermitage
 * Journey
