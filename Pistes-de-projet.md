@@ -6,6 +6,8 @@ L'objet pourrait s'incarner dans un cube multi facettes. Sur chacune d'elle, un 
 
 ![Controleur multi-facettes](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Controleur.jpg)
 
+![Controleur_Scenario](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Controleur_02.jpg)
+
 
 ### Faire communauté anonyme
 
