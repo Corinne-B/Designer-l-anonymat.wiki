@@ -11,4 +11,5 @@ Ici vous retrouverez toutes les réflexions relatives au projet.
 **Sur notre production**
 * [Pistes de projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Pistes-de-projet)
 
-Designer l'anonymat. Quentin Laloux / Riwad Salim / Valentin Socha. École Estienne - 2017
+**Crédits**
+Designer l'anonymat, par Quentin Laloux, Riwad Salim et Valentin Socha. École Estienne - 2017
