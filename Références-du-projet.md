@@ -64,6 +64,10 @@ http://www.creativeapplications.net/games/current-times-workification-of-compute
 http://www.theverge.com/2016/7/12/12167120/twitch-plays-pokemon-go-stream
 ![Twitch Play Pokemon](https://static1.gamespot.com/uploads/original/123/1239113/3093693-plays.jpg)
 
+* Paper Planes
+https://paperplanes.world/
+![Paper Planes](http://cdn02.androidauthority.net/wp-content/uploads/2016/09/Screen-Shot-2016-09-21-at-19.37.50-840x410.png)
+
 # <a name="politique"></a>Design politique
 * disturb.io
 Elliot Lepers
