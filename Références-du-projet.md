@@ -36,6 +36,10 @@ http://papersplea.se/
 https://www.thefidgetcube.co/
 ![Fidget Cube](http://cmzone.vzbqbxhynotw9ion96xv.netdna-cdn.com/wp-content/uploads/2016/09/Fidget-Cube-3.jpg)
 
+* Panopticon
+http://panoptic-lab.com/panopticon/
+![Panopticon](http://ferdinanddervieux.com/img/panopticon-ferdinand-dervieux-1.jpg)
+
 # <a name="communaute"></a>Communauté et Ermitage
 * Journey
 http://thatgamecompany.com/games/journey/
@@ -85,3 +89,6 @@ https://www.datak.ch/#/start
 
 * Do not track https://donottrack-doc.com/fr/
 ![Do not track](http://www.sunnysideofthedoc.com/wp-content/uploads/2016/02/donottrack7.png)
+
+* Along the Trail http://panoptic-lab.com/alongthetrail/
+![Along the trail](https://louiseveillard.com/content/projets/3-along-the-trail/u2-boite.jpg)
