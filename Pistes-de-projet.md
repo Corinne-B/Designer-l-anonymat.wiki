@@ -15,7 +15,7 @@ Un dispositif combinant un écran et un routeur (permettant de créer un réseau
 
 L'ensemble est diffusé sous le format open source, permettant tout à chacun de le reproduire à moindre frais avec ses outils à disposition. On pourrait imaginer le réseau des fab labs qui propose des workshops à destination de ces lieux afin qu'ils viennent construire leur propre écran.
 
-On pourrait imaginé déployer ce dispositif chez les Grands Voisins par exemple.
+On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple.
 
 ![](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche.jpg)
 
