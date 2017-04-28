@@ -77,6 +77,10 @@ https://activetheory.net/work/racer
 https://studiomoniker.com/projects/do-not-touch
 ![Do not touch](http://www.arshake.com/wp-content/uploads/2015/09/tumblr_mlb4y5AE2Q1qz9vlao2_1280.png)
 
+* Keep talking and nobody explodes
+http://www.keeptalkinggame.com/
+![Keep talking and nobody explodes](http://www.keeptalkinggame.com/assets/images/ktane_gameplay.jpg)
+
 # <a name="maker"></a>Esprit maker et DIY
 
 * Eniarof
