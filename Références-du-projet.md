@@ -2,6 +2,7 @@
 * [Design émergent](#emergent)
 * [Contre-dispositif](#contre)
 * [Communauté et ermitage](#communaute)
+* [Esprit maker / DIY](#maker)
 * [Design politique](#politique)
 * [Design critique](#critique)
 * [Problématique des données personelles](#data)
@@ -67,6 +68,12 @@ http://www.theverge.com/2016/7/12/12167120/twitch-plays-pokemon-go-stream
 * Paper Planes
 https://paperplanes.world/
 ![Paper Planes](http://cdn02.androidauthority.net/wp-content/uploads/2016/09/Screen-Shot-2016-09-21-at-19.37.50-840x410.png)
+
+# <a name="maker"></a>Esprit maker et DIY
+
+* Eniarof
+http://www.eniarof.com/
+![Eniarof](https://d3v4jsc54141g1.cloudfront.net/uploads/reward_image/image/13648/normal__Eniarof_Aix_2013_1203_Web.JPG)
 
 # <a name="politique"></a>Design politique
 * disturb.io
