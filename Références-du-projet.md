@@ -71,7 +71,7 @@ https://paperplanes.world/
 
 * Racer
 https://activetheory.net/work/racer
-![Racer](http://www.geek.com/wp-content/uploads/2013/05/gracer.jpg)
+![Racer](http://www.adweek.com/wp-content/uploads/files/blogs/google-chrome-racer-hed-2013.jpg)
 
 # <a name="maker"></a>Esprit maker et DIY
 
