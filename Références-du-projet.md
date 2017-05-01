@@ -2,6 +2,7 @@
 * [Design émergent](#emergent)
 * [Contre-dispositif](#contre)
 * [Communauté et ermitage](#communaute)
+* [Sérendipité] (#serendipite)
 * [Esprit maker / DIY](#maker)
 * [Design politique](#politique)
 * [Design critique](#critique)
@@ -81,8 +82,12 @@ https://studiomoniker.com/projects/do-not-touch
 http://www.keeptalkinggame.com/
 ![Keep talking and nobody explodes](http://www.keeptalkinggame.com/assets/images/ktane_gameplay.jpg)
 
-# <a name="maker"></a>Esprit maker et DIY
+# <a name="serendipite"></a>Sérendipité
+* Serendipity door
+http://www.studioflair.fr/works/door/
+![Serendipity door](http://www.studioflair.fr/wp-content/uploads/2016/03/image_instalaltion_1749590.png)
 
+# <a name="maker"></a>Esprit maker et DIY
 * Eniarof
 http://www.eniarof.com/
 ![Eniarof](https://d3v4jsc54141g1.cloudfront.net/uploads/reward_image/image/13648/normal__Eniarof_Aix_2013_1203_Web.JPG)
