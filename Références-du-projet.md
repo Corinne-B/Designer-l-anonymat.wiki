@@ -2,7 +2,7 @@
 * [Design émergent](#emergent)
 * [Contre-dispositif](#contre)
 * [Communauté et ermitage](#communaute)
-* [Sérendipité] (#serendipite)
+* [Sérendipité](#serendipite)
 * [Esprit maker / DIY](#maker)
 * [Design politique](#politique)
 * [Design critique](#critique)
