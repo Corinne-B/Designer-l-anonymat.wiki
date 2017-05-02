@@ -4,7 +4,7 @@ Ici vous retrouverez toutes les réflexions relatives au projet.
 * [Actualité du sujet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Actualit%C3%A9-du-sujet)
 
 **Sur notre démarche et nos inspirations**
-* [Nos profils](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Profils)
+* [Profils](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Profils)
 * [Valeurs et objectifs du projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Valeurs-et-objectifs-du-projet)
 * [Contexte du projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Contexte-du-projet)
 * [Références du projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/R%C3%A9f%C3%A9rences-du-projet)
