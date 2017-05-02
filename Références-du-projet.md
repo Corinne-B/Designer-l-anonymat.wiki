@@ -82,6 +82,10 @@ https://studiomoniker.com/projects/do-not-touch
 http://www.keeptalkinggame.com/
 ![Keep talking and nobody explodes](http://www.keeptalkinggame.com/assets/images/ktane_gameplay.jpg)
 
+* Pourparlers
+https://www.mediapart.fr/journal/culture-idees/221016/mediajam-decouvrez-nos-huit-jeux-video-citoyens-et-engages
+![Pourparlers](https://beta.canardpc.com/sites/default/files/348-221-pourparlers_1.jpg)
+
 # <a name="serendipite"></a>Sérendipité
 * Serendipity door
 http://www.studioflair.fr/works/door/
