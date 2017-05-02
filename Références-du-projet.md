@@ -128,3 +128,7 @@ https://www.datak.ch/#/start
 
 * Along the Trail http://panoptic-lab.com/alongthetrail/
 ![Along the trail](https://louiseveillard.com/content/projets/3-along-the-trail/u2-boite.jpg)
+
+* Pirate Box
+https://piratebox.cc/
+![Pirate Box](https://piratebox.cc/_media/pbx30.gif)
