@@ -100,9 +100,13 @@ http://www.eniarof.com/
 https://diplomes2016.etapes.com/l-autre-information-2-11527
 ![L'autre information](https://violaine-avez.fr/IMAGES/INFORMATION%20URBAINE/img_information_urbaine_1.jpg)
 
-* Cairn
+* Cairn (L'atelier des chercheurs)
 https://www.latelier-des-chercheurs.fr/outils/cairn
 ![Cairn](https://www.latelier-des-chercheurs.fr/thumbs/outils/cairn/dsc_8282-1440x961-q60.jpg)
+
+* Station de documentation (L'atelier des chercheurs)
+https://www.latelier-des-chercheurs.fr/outils/station-de-documentation
+![Station de documentation](https://www.latelier-des-chercheurs.fr/thumbs/outils/station-de-documentation/_1060635-1440x961-q60.jpg)
 
 # <a name="politique"></a>Design politique
 * disturb.io
