@@ -21,6 +21,12 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 
 ![Affiche Interactive](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche_02.jpg)
 
+![Gaite Lyrique Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GaiteLyrique.jpg)
+
+![Grands Voisins Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GrandsVoisins.jpg)
+
+![Tiers Lieux Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_TiersLieux.jpg)
+
 ### Jouer le méchant
 
 Un jeu dans lequel on incarne le méchant ou en tout cas, on met en avant nos pratiques d'identification et de surveillance.
