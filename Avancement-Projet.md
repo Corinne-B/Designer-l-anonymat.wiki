@@ -1,0 +1,21 @@
+
+
+### Faire communauté anonyme
+
+Un dispositif combinant un écran et un routeur (permettant de créer un réseau local). Ce dernier se place dans des lieux de vie public et permet d'afficher un certains nombre d'information sur le lieu (règles, calendrier, événements...). La particularité est que tout à chacun en se connectant sur le réseau peut modifier ces informations. Toute modification peut être contestée, discutée. L'idée est de produire en communauté ces informations. Le tout garantie aussi l'anonymat des utilisateurs.
+
+L'ensemble est diffusé sous le format open source, permettant tout à chacun de le reproduire à moindre frais avec ses outils à disposition. On pourrait imaginer le réseau des fab labs qui propose des workshops à destination de ces lieux afin qu'ils viennent construire leur propre écran.
+
+On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple.
+
+![](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche.jpg)
+
+![Affiche Interactive](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche_02.jpg)
+
+![Gaite Lyrique Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GaiteLyrique.jpg)
+
+![Grands Voisins Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GrandsVoisins.jpg)
+
+![Tiers Lieux Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_TiersLieux.jpg)
+
+![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
