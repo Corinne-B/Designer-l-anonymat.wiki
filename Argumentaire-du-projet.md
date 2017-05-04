@@ -7,6 +7,7 @@
     * [Le *faire* au centre de tout](#faire)
 * [Lieux envisagés](#lieux)
 * [Modèles et références](#modeles)
+* [L'anonymat](#anonymat)
 
 **Résumé** : Un objet destiné aux communautés de création (makers, hackerspaces, fablabs) pour échanger des idées et faire grandir des projets.
 
@@ -35,10 +36,14 @@ Force de la collaboration : réunion de personnes partageant un intérêt pour l
 ## <a name="faire"></a>Le *faire* au centre de tout
 Parmi les valeurs de l’éthique hacker : l’individu n’est pas apprécié selon son identité intrinsèque mais pour sa production même, la matière qu’il a mis en forme. L’individu ne se qualifie pas et n’est pas reconnu pour son identité de genre, sexuelle, religieuse… mais pour sa production, son acte de création.
 
-
 # <a name="lieux"></a>Lieux envisagés
 Des espaces de création et de collaboration, centres associatifs, espaces de création et de travail. Concrètement : hackerspace, fablabs dans un premier temps, peut être prolongé à d’autres structures qui proposent des ateliers de créations (pôles culturels tels que la Gaîté Lyrique, bibliothèques…).
 
-
 # <a name="modeles"></a>Modèles et références
 Modèle du wiki : contributions, complétions et modifications opérées de manière collectives, partage de connaissances, ressources. Agrégation d’une communauté. Modèle ouvert.
+
+# <a name="anonymat"></a>L'anonymat
+Dans notre projet, la notion d'anonymat se retrouve à plusieurs niveaux : 
+* Sur un plan technique, le dispositif garantit l'anonymat des utilisateurs : création d'un réseau local déconnecté d'Internet, rejet d'une identification sur le modèle de la base de données… Cela suppose de chercher d'autres façons d'identifier les individus, pourquoi pas sous forme de signes graphiques (à approfondir)
+* Sur un plan social, les utilisateurs sont invités à participer sans pour autant engager « physiquement » leur identité, évitant ainsi toute forme de jugement de la part des autres utilisateurs. Le dispositif, par ses mécaniques d'utilisation, impulse une pratique de l'anonymat.
+* Le design du dispositif s'inscrit lui aussi dans une forme d'anonymat : les finalités ne sont pas déterminées ou, tout du moins, peuvent être redéfinies ; le dispositif peut être augmenté, enrichi, ect.
