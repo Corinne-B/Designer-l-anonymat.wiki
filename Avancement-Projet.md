@@ -21,3 +21,5 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
 
 ![Notices](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Notices.jpg)
+
+![À réaliser](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_ARealiser.jpg)
