@@ -9,7 +9,7 @@
 * [Modèles et références](#modeles)
 * [L'anonymat](#anonymat)
 
-**Résumé** : Un objet destiné aux communautés de création (makers, hackerspaces, fablabs) pour échanger des idées et faire grandir des projets.
+**Résumé** : Un objet destiné aux communautés (makers, hackerspaces, fablabs) pour échanger des idées et faire grandir des projets.
 
 # <a name="objectifs"></a>Objectifs 
 
