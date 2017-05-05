@@ -17,13 +17,13 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 ![Grands Voisins Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GrandsVoisins.jpg)
 
 Convoquer des brainstorms globaux avec les gens sur le réseau.
-Les passants peuvent participer au ##brainstorm##, de manière distante.
+Les passants peuvent participer au brainstorm, de manière distante.
 
 
 ![Tiers Lieux Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_TiersLieux.jpg)
 
 Proposer son aide (donner des références, poser des questions) de manière anonyme.
-Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu. 
+Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu.
 
 
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
