@@ -31,6 +31,10 @@ Un objet modulable, qui pourrait-être augmenté de contenu : un haut-parleur, d
 
 ![Notices](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Notices.jpg)
 
+Avec l'objet est transmis une notice d'utilisation, comprendre comment l'utiliser, le développer.
+
+D'autre part, une notice de fonctionnement, pour comprendre comment marche l'objet.
+
 ![À réaliser](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_ARealiser.jpg)
 Le projet, se décline en plusieurs parties : 
 * un routeur (pour créer un réseau)
