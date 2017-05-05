@@ -25,6 +25,7 @@ Proposer son aide (donner des références, poser des questions) de manière ano
 Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu. 
 
 
+
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
 
 ![Notices](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Notices.jpg)
