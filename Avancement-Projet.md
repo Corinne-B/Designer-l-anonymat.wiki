@@ -36,3 +36,4 @@ Le projet, se décline en plusieurs parties :
 * l'interface de l'objet
 * un kit de fabrication de l'objet
 * de la documentation d'usage et de fonctionnement
+* site web de partage
