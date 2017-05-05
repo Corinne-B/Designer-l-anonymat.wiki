@@ -16,8 +16,6 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 
 ![Grands Voisins Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GrandsVoisins.jpg)
 
-![Tiers Lieux Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_TiersLieux.jpg)
-
 Convoquer des brainstorms globaux avec les gens sur le réseau.
 
 Proposer son aide (donner des références, poser des questions) de manière anonyme.
@@ -25,6 +23,7 @@ Proposer son aide (donner des références, poser des questions) de manière ano
 Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu. 
 
 
+![Tiers Lieux Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_TiersLieux.jpg)
 
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
 
