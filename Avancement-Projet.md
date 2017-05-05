@@ -31,3 +31,8 @@ Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visi
 ![Notices](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Notices.jpg)
 
 ![À réaliser](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_ARealiser.jpg)
+Le projet, se décline en plusieurs parties : 
+* un routeur (pour créer un réseau)
+* l'objet
+* un kit de fabrication de l'objet
+* de la documentation d'usage et de fonctionnement
