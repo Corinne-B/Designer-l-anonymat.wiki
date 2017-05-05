@@ -27,6 +27,7 @@ Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visi
 
 
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
+Un objet modulable, qui pourrait-être augmenté de contenu : un haut-parleur, des contrôleurs, un disque-dur...
 
 ![Notices](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Notices.jpg)
 
