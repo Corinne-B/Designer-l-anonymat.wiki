@@ -1,4 +1,6 @@
-# Hugo Hilaire / 5 mai
+* [Hugo Hilaire / 5 mai](#5mai)
+
+# <a name="5mai"></a>Hugo Hilaire / 5 mai
 
 Créer une plateforme collaborative pour des espaces de travail. Créer un « objet totem », qui incarne notre projet, fasse son identité. Retour sur un « écran » ?
 Un routeur Wifi avec un ordinateur et un serveur > appel aux utilisateurs pour se connecter > webapp soutenues par des règles.
