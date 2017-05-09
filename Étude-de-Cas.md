@@ -21,3 +21,8 @@ Présentation sous la forme de CMS prêts à l'emploi à installer sur un serveu
 * Wiki-how http://fr.wikihow.com/
 * Instructables https://www.instructables.com/
 * Thingiverse http://www.thingiverse.com/
+
+## Application Fab Manager
+Solution créée sur mesure, au plus près des besoins des fablabs. Création par un fablab de Grenoble, rendu open-source, appropriable par tous les fablabs qui le désirent. https://fablab.lacasemate.fr
+
+* Fab Manager https://fablab.lacasemate.fr/
