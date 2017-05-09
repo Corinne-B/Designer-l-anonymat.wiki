@@ -3,7 +3,12 @@ Des outils focalisés sur le textuel. Difficile pour ne pas dire impossible d'aj
 Fonctions basiques d'un simple éditeur de texte.  
 
 ## Etherpad
+http://etherpad.org/
 
 ## Framapad
+https://framapad.org/
+
+## PiratePad
+http://piratepad.net/
 
 ## Evernote
