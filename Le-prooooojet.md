@@ -43,3 +43,5 @@ Le projet, se décline en plusieurs parties :
 * site web de partage
 
 ![Schéma d'usage](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Schema_Utilisation.png)
+
+[https://github.com/Corinne-B/Designer-l-anonymat](Communauté anonyme)
