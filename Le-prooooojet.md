@@ -44,4 +44,4 @@ Le projet, se décline en plusieurs parties :
 
 ![Schéma d'usage](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Schema_Utilisation.png)
 
-[https://github.com/Corinne-B/Designer-l-anonymat](Communauté anonyme)
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_CounauteAnonye.jpg](Communauté anonyme)
