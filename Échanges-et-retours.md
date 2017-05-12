@@ -43,3 +43,4 @@ Une manipulation à la souris. Une multiplicité de souris pour un même écran 
 
 
 # <a name="12mai"></a>12 mai
+
