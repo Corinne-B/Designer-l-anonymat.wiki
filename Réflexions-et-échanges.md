@@ -49,3 +49,5 @@ L'idée du projet est de proposer un outil pour des communautés déjà existant
 On s'intègre dans une communauté pour poursuivre celle-ci sur le numérique.
 
 L'objet conçu pourrait permettre uniquement l'édition (en local). La consultation pourrait, elle, s'opérer en ligne.
+
+Les personnes qui utilisent le services sont représentés, non par des noms, mais par des signes graphiques. Cette identité graphique est modulable. Chacun est représenté par un curseur qui change selon la posture de son propriétaire. Si j'erre, je suis représenté en triangle. Si je suis en recherche, je deviens un cercle.
