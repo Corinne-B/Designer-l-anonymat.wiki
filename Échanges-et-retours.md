@@ -20,12 +20,14 @@ Un dispositif à double usage :
 D'une part, les visiteurs qui peuvent prendre connaissance des actualités du fab lab par le biais des projets qui y sont (ou ont été) réalisés.
 D'autre part, les utilisateurs, peuvent "archiver" leurs recherches/projets sur ce dispositif.
 
-Un objet totem qui appel des rituels. Ces rituels s'incarnent dans un méta-langage.
+Un objet totem qui appelle des rituels. Ces rituels s'incarnent dans un méta-langage. Le méta langage permettrait d'introduire des codes culturels communautaire.
 
-##Qui est anonyme ?##
+**Qui est anonyme ?**
+
 Tout le monde doit être anonyme. Cependant, l'anonymat ne doit pas faire disparaître la paternité. On doit savoir que X est à l'initiative du projet Y. Les visiteurs (anonymes) peuvent rentrer en contact avec les projets qui l'intéresse (et pas avec les gens). Une communauté anonyme.
 
-##Comment aborder l'appareillage selon les contextes ?##
+**Comment aborder l'appareillage selon les contextes ?**
+
 Centrer l'objet de discussion sur l'objet phare du lieu.
 Dans le fab lab, ##les projets##
 Dans la bibliothèque, ##les livres##
