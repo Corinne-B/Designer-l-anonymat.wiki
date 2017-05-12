@@ -48,4 +48,4 @@ L'idée du projet est de proposer un outil pour des communautés déjà existant
 
 On s'intègre dans une communauté pour poursuivre celle-ci sur le numérique.
 
-L'objet conçu pourrait permettre uniquement l'édition (en local). La consultation pourrait elle, s'opérer en ligne.
+L'objet conçu pourrait permettre uniquement l'édition (en local). La consultation pourrait, elle, s'opérer en ligne.
