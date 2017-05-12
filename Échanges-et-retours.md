@@ -1,5 +1,6 @@
 * [Hugo - 5 mai](#5mai)
 * [Gaité Lyrique - 11 mai](#11mai)
+* [12 mai](#12mai)
 
 # <a name="5mai"></a>Hugo - 5 mai
 
@@ -39,3 +40,6 @@ Chez les grands voisins, **les évènements**
 **Utilisation de la borne**
 
 Une manipulation à la souris. Une multiplicité de souris pour un même écran permet d'interagir à plusieurs à la fois. Une offuscation de l'interface. Chacun s'incarne par un curseur (incarnation anonyme).
+
+
+# <a name="12mai"></a>12 mai
