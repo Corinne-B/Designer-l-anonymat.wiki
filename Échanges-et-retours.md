@@ -1,7 +1,7 @@
-* [Hugo / 5 mai](#5mai)
-* [11 mai](#11mai)
+* [Hugo - 5 mai](#5mai)
+* [Gaité Lyrique - 11 mai](#11mai)
 
-# <a name="5mai"></a>Hugo / 5 mai
+# <a name="5mai"></a>Hugo - 5 mai
 
 Créer une plateforme collaborative pour des espaces de travail. Créer un « objet totem », qui incarne notre projet, fasse son identité. Retour sur un « écran » ?
 Un routeur Wifi avec un ordinateur et un serveur > appel aux utilisateurs pour se connecter > webapp soutenues par des règles.
@@ -13,4 +13,5 @@ Références :
 * Slack / Mattermost
 
 
-# <a name="11mai"></a>11 mai
+# <a name="11mai"></a>Gaité Lyrique - 11 mai
+
