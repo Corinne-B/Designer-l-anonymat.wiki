@@ -38,4 +38,4 @@ Chez les grands voisins, **les évènements**
 
 **Utilisation de la borne**
 
-Une manipulation à la souris. Une multiplicité de souris pour un même écran permet d'interagir à plusieurs à la fois. Une offuscation de l'interface. Chacun s'incarne par un curseur (signe anonyme).
+Une manipulation à la souris. Une multiplicité de souris pour un même écran permet d'interagir à plusieurs à la fois. Une offuscation de l'interface. Chacun s'incarne par un curseur (incarnation anonyme).
