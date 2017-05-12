@@ -31,7 +31,7 @@ Tout le monde doit être anonyme. Cependant, l'anonymat ne doit pas faire dispar
 Centrer l'objet de discussion sur l'objet phare du lieu.
 
 Dans le fab lab, **les projets**
-
 Dans la bibliothèque, **les livres**
+***
 
 Chez les grands voisins, **les évènements**
