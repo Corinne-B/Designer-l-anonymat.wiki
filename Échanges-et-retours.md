@@ -22,7 +22,7 @@ Références :
 D'une part, les visiteurs qui peuvent prendre connaissance des actualités du fab lab par le biais des projets qui y sont (ou ont été) réalisés.
 D'autre part, les utilisateurs, peuvent "archiver" leurs recherches/projets sur ce dispositif.
 
-Un objet totem qui appelle des rituels. Ces rituels s'incarnent dans un méta-langage. Le méta langage permettrait d'introduire des codes culturels communautaire.
+Un objet totem qui appelle des rituels. Ces rituels s'incarnent dans un méta-langage. Le méta-langage permettrait d'introduire des codes culturels communautaire. Le méta-langage doit exister si il remplit des fonctions de rapidité (les pings sur les cartes dans les jeux vidéos), de renforcement du sens (les smileys)
 
 **Qui est anonyme ?**
 
