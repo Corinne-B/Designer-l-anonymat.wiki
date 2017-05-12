@@ -8,7 +8,7 @@ Ici vous retrouverez toutes les réflexions relatives au projet.
 * [Argumentaire du projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Argumentaire-du-projet)
 * [Références du projet](https://github.com/Corinne-B/Designer-l-anonymat/wiki/R%C3%A9f%C3%A9rences-du-projet)
 * [Études de cas](https://github.com/Corinne-B/Designer-l-anonymat/wiki/%C3%89tude-de-Cas)
-* [Échanges et retours](https://github.com/Corinne-B/Designer-l-anonymat/wiki/%C3%89changes-et-retours)
+* [Réflexions et échanges](https://github.com/Corinne-B/Designer-l-anonymat/wiki/R%C3%A9flexions-et-%C3%A9changes)
 
 **Sur notre production**
 * [(Pistes de projet)](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Pistes-de-projet)
