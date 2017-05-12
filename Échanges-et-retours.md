@@ -35,3 +35,7 @@ Centrer l'objet de discussion sur l'objet phare du lieu.
 Dans le fab lab, **les projets**
 Dans la bibliothèque, **les livres**
 Chez les grands voisins, **les évènements**
+
+**Utilisation de la borne**
+
+Une manipulation à la souris. Une multiplicité de souris pour un même écran permet d'intéragir. Une offuscation de l'interface. Chacun s'incarne par un curseur.
