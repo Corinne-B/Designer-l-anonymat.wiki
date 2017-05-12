@@ -15,3 +15,5 @@ Références :
 
 # <a name="11mai"></a>Gaité Lyrique - 11 mai
 
+Un dispositif à double usage : D'une part, les visiteurs qui peuvent prendre connaissance des actualités du fab lab par le biais des projets qui y sont (ou ont été) réalisés.
+D'autre part, les utilisateurs, peuvent "archiver" leurs recherches/projets sur ce dispositif.
