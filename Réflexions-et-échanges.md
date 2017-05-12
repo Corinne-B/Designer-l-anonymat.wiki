@@ -44,7 +44,8 @@ Une manipulation à la souris. Une multiplicité de souris pour un même écran 
 
 # <a name="12mai"></a>12 mai
 
-L'idée du projet est de poursuivre des communautés déjà existantes, sur le réseau numérique. Garantir l'anonymat est ici une identité limitée au contexte qui nous intéresse : les projets pour les fab labs, les livres dans une bibliothèque...
+L'idée du projet est de proposer un outil pour des communautés déjà existantes. Cet outil permettrait de continuer la communauté sur le réseau en garantissant l'anonymat. Garantir l'anonymat est limiter une identité au contexte qui nous intéresse : les projets pour les fab labs, les livres dans une bibliothèque...
+
 On s'intègre dans une communauté pour poursuivre celle-ci sur le numérique.
 
 L'objet pourrait permettre uniquement l'édition (en local).
