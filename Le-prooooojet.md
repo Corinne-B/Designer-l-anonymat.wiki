@@ -1,6 +1,7 @@
 * [Faire communauté anonyme](#Communaute)
 * [Les lieux](#Lieux)
 * [Modulables](#Modulables)
+* [Parcours](#Parcours)
 * [Présentation](#Presentation)
 
 # <a name ="Communaute">Faire communauté anonyme</a>
@@ -52,6 +53,10 @@ Le projet, se décline en plusieurs parties :
 * un kit de fabrication de l'objet
 * de la documentation d'usage et de fonctionnement
 * site web de partage
+
+<a name = "Parcours">Parcours</a>
+
+***
 
 ![Schéma d'usage](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Schema_Utilisation.png)
 
