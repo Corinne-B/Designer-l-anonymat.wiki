@@ -54,7 +54,7 @@ Le projet, se décline en plusieurs parties :
 * de la documentation d'usage et de fonctionnement
 * site web de partage
 
-<a name = "Parcours">Parcours</a>
+# <a name = "Parcours">Parcours</a>
 
 ***
 
