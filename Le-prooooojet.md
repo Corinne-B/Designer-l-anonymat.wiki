@@ -1,6 +1,5 @@
-[Faire communauté anonyme](#Communaute)
-
-[Présentation](#Presentation)
+* [Faire communauté anonyme](#Communaute)
+* [Présentation](#Presentation)
 
 ### <a>Communaute</a>Faire communauté anonyme
 
