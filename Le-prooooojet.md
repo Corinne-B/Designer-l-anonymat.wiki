@@ -14,7 +14,7 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 
 ![Affiche Interactive](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche_02.jpg)
 
-<a>Lieux</a>Les lieux
+### <a>Lieux</a> Les lieux
 
 ![Gaite Lyrique Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GaiteLyrique.jpg)
 
