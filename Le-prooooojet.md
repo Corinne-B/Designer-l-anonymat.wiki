@@ -30,7 +30,7 @@ Les passants peuvent participer au brainstorm, de manière distante.
 Proposer son aide (donner des références, poser des questions) de manière anonyme.
 Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu.
 
-###<a name = "Modulables">Modulables</a>
+### <a name = "Modulables"> Modulables</a>
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
 Un objet modulable, qui pourrait-être augmenté de contenu : un haut-parleur, des contrôleurs, un disque-dur...
 
