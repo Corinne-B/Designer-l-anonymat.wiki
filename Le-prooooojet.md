@@ -45,3 +45,19 @@ Le projet, se décline en plusieurs parties :
 ![Schéma d'usage](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Schema_Utilisation.png)
 
 ![Communauté Anonyme](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_CounauteAnonye.jpg)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-02.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-03.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-04.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-05.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-06.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-07.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-08.jpg](Presentation)
+
+[https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-09.jpg](Presentation)
