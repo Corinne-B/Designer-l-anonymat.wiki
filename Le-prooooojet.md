@@ -1,4 +1,5 @@
 * [Faire communauté anonyme](#Communaute)
+* [Les lieux](#Lieux)
 * [Présentation](#Presentation)
 
 ### <a>Communaute</a>Faire communauté anonyme
@@ -12,6 +13,8 @@ On pourrait imaginer ce dispositif déployé chez les Grands Voisins par exemple
 ![](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche.jpg)
 
 ![Affiche Interactive](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Affiche_02.jpg)
+
+<a>Lieux</a>Les lieux
 
 ![Gaite Lyrique Contexte](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_GaiteLyrique.jpg)
 
