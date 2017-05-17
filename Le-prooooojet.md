@@ -5,6 +5,9 @@
 
 # <a name ="Communaute">Faire communauté anonyme</a>
 
+***
+
+
 Un dispositif combinant un écran et un routeur (permettant de créer un réseau local). Ce dernier se place dans des lieux de vie public et permet d'afficher un certains nombre d'information sur le lieu (règles, calendrier, événements...). La particularité est que tout à chacun en se connectant sur le réseau peut modifier ces informations. Toute modification peut être contestée, discutée. L'idée est de produire en communauté ces informations. Le tout garantie aussi l'anonymat des utilisateurs.
 
 L'ensemble est diffusé sous le format open source, permettant tout à chacun de le reproduire à moindre frais avec ses outils à disposition. On pourrait imaginer le réseau des fab labs qui propose des workshops à destination de ces lieux afin qu'ils viennent construire leur propre écran.
@@ -31,6 +34,9 @@ Proposer son aide (donner des références, poser des questions) de manière ano
 Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu.
 
 # <a name = "Modulables"> Modulables</a>
+
+***
+
 ![Modulable](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_Modulable.jpg)
 Un objet modulable, qui pourrait-être augmenté de contenu : un haut-parleur, des contrôleurs, un disque-dur...
 
@@ -53,6 +59,9 @@ Le projet, se décline en plusieurs parties :
 
 
 # <a name="Presentation"> </a>Présentation
+
+***
+
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-02.jpg)
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-03.jpg)
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-04.jpg)
