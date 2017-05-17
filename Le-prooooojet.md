@@ -3,7 +3,7 @@
 * [Modulables](#Modulables)
 * [Présentation](#Presentation)
 
-### <a name ="Communaute">Faire communauté anonyme</a>
+## <a name ="Communaute">Faire communauté anonyme</a>
 
 Un dispositif combinant un écran et un routeur (permettant de créer un réseau local). Ce dernier se place dans des lieux de vie public et permet d'afficher un certains nombre d'information sur le lieu (règles, calendrier, événements...). La particularité est que tout à chacun en se connectant sur le réseau peut modifier ces informations. Toute modification peut être contestée, discutée. L'idée est de produire en communauté ces informations. Le tout garantie aussi l'anonymat des utilisateurs.
 
