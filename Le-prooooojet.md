@@ -1,4 +1,4 @@
-
+[Presentation](#Presentation)
 
 ### Faire communauté anonyme
 
@@ -46,6 +46,8 @@ Le projet, se décline en plusieurs parties :
 
 ![Communauté Anonyme](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Recherches_Macro_Projet_CounauteAnonye.jpg)
 
+
+<a name="Presentation"> </a> Presentation
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-02.jpg)
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-03.jpg)
 ![Presentation](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Presentation/MacroProjet_Presentation-04.jpg)
