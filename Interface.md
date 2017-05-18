@@ -1,6 +1,12 @@
 # Interface visiteur
 Une interface d'exploration, d'errance.
 
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-01.jpg)
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-02.jpg)
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-03.jpg)
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-04.jpg)
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-05.jpg)
+
 # Interface utilisateur
 Une interface d'archivage WYSINWYG.
 Archivage des contenus (h1,h2,h3...).
