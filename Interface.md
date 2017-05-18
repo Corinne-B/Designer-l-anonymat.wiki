@@ -5,7 +5,7 @@ Une interface d'exploration, d'errance.
 ![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-02.jpg)
 ![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-03.jpg)
 ![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-04.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-05.jpg)
+![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-08.jpg)
 
 # Interface utilisateur
 Une interface d'archivage WYSINWYG.
