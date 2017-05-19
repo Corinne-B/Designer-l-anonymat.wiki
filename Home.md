@@ -1,3 +1,5 @@
+Nous sommes le collectif de designers Corinne B. Nous avons une pratique indépendante mais certaines valeurs que nous partageons, ou certains questionnements posées par le numérique nous ont incité à nous rapprocher. Les valeurs du collectif, du partage nous animent particulièrement, tout comme celles de la connaissance, de la transmission, de l’apprentissage — en cela, nous adhérons à la philosophie et aux valeurs de communautés telles que les hackers et les makers l’abordent. Notre « design » à nous serait un design responsable, orienté voire (ré)orienté vers un individu actif. Et toujours avec ce souci de conserver une posture critique sur notre démarche.
+
 Ici vous retrouverez toutes les réflexions relatives au projet.
 
 **Sur notre réflexion**
