@@ -4,11 +4,11 @@ Une interface d'exploration, d'errance.
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_0.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_5b.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-01.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-02.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-03.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-04.jpg)
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/Design_Interface-08.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_1.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_2.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_3.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_4.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
 Logique des contenus : chaque brique de contenu (média, élément d'interface, agrégation de médias) est indexable
 ![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/1805_ui_6.jpg)
 
