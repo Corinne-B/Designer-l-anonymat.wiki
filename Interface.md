@@ -10,7 +10,7 @@ Une interface d'exploration, d'errance.
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_4.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
 Logique des contenus : chaque brique de contenu (média, élément d'interface, agrégation de médias) est indexable
-![Interface](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Interface/1805_ui_6.jpg)
+![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_6.jpg)
 
 # Interface utilisateur
 Une interface d'archivage WYSINWYG.
