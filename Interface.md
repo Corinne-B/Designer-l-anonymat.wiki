@@ -1,6 +1,7 @@
 # Interface visiteur
 Une interface d'exploration, d'errance. Travail sur une navigation dans la profondeur.
 
+Mockup d'interfaces.
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_01.jpg)
@@ -8,7 +9,7 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0003.png)
 
 ***
-
+Recherches d'interface sur carnet. 
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_5b.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_1.jpg)
