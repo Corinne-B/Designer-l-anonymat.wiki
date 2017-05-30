@@ -2,6 +2,7 @@
 Une interface d'exploration, d'errance.
 
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
+![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_01.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_0.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_5b.jpg)
