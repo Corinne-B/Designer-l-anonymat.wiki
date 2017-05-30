@@ -7,8 +7,8 @@ Mockup d'interfaces.
 ![Interface basée sur les cadres et la profondeur](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface sur des cadres et un fond, rappelant les papiers peints](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_01.jpg)
-![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0017.png)
-![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0003.png)
+![Interface avec fonds texturés en points](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0017.png)
+![Interface avec fond à moitifs](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0003.png)
 
 ***
 Recherches d'interface sur carnet. 
