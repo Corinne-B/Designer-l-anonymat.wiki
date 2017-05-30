@@ -6,6 +6,8 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 Mockup d'interfaces.
 ![Interface basée sur les cadres et la profondeur](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface sur des cadres et un fond, rappelant les papiers peints](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
+![Interface basée sur l'hétérogénéité des formes](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_03.jpg
+![Interface sur la boite et la profondeur](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_06.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_01.jpg)
 ![Interface avec fonds texturés en points](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0017.png)
 ![Interface avec fond à moitifs](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0003.png)
