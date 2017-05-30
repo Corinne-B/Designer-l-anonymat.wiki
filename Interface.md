@@ -9,7 +9,6 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 
 ***
 
-![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_0.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_5b.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_1.jpg)
