@@ -1,6 +1,8 @@
 # Interface visiteur
 Une interface d'exploration, d'errance. Travail sur une navigation dans la profondeur.
 
+***
+
 Mockup d'interfaces.
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
