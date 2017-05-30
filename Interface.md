@@ -4,7 +4,7 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 ***
 
 Mockup d'interfaces.
-![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
+![Interface basée sur les cadres et la profondeur](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_01.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0017.png)
