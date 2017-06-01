@@ -1,5 +1,6 @@
 * [Faire communauté anonyme](#Communaute)
 * [Les lieux](#Lieux)
+* [Le dispositif](#Dispositif)
 * [Modulables](#Modulables)
 * [Parcours](#Parcours)
 * [Présentation](#Presentation)
@@ -33,6 +34,10 @@ Les passants peuvent participer au brainstorm, de manière distante.
 
 Proposer son aide (donner des références, poser des questions) de manière anonyme.
 Les gens peuvent partager leurs projets et leurs avancées afin d'avoir une visibilité sur le public du lieu.
+
+# <a name ="Dispositif">Le dispositif</a>
+
+![Dispositf](https://raw.githubusercontent.com/Corinne-B/Designer-l-anonymat/master/Images/Dispositif/0106_schema_dispositif.jpg)
 
 # <a name = "Modulables"> Modulables</a>
 
