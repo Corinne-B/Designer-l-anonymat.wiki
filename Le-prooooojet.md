@@ -62,6 +62,11 @@ Le projet, se décline en plusieurs parties :
 # <a name = "Parcours">Parcours</a>
 
 ***
+![Parcours Visiteur](http://valentinsocha.fr/corinneb/medias/img/2205_parcours_vis_visite.jpg)
+
+![Parcours visiteur qui cherche un contenu](http://valentinsocha.fr/corinneb/medias/img/2205_parcours_vis_download.jpg)
+
+![Parcours utilisateur première visite](http://valentinsocha.fr/corinneb/medias/img/2205_parcours_uti_creaprojet.jpg)
 
 ![Schéma d'usage](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Schema_Utilisation.png)
 
