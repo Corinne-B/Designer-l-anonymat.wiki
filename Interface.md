@@ -3,7 +3,7 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 
 ***
 
-Ajout de contenu interactif —ici sur la —, permettant de convoquer la communauté (vote, sondage...)
+Ajout de contenu interactif —ici sur la page d'accueil—, permettant de convoquer la communauté (vote, sondage...)
 
 ![Page d'accueil avec sondage](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_035.png)
 ![Page d'accueil avec sondage](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_034.png)
