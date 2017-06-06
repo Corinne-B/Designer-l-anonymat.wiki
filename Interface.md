@@ -12,6 +12,7 @@ Ajout de contenu interactif —ici sur la —, permettant de convoquer la commun
 ***
 
 Mockup d'interfaces.
+
 ![Interface basée sur les cadres et la profondeur](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface sur des cadres et un fond, rappelant les papiers peints](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
 ![Interface basée sur l'hétérogénéité des formes](http://valentinsocha.fr/corinneb/medias/img/2905_recherches_ui_03.jpg)
@@ -22,6 +23,7 @@ Mockup d'interfaces.
 
 ***
 Recherches d'interface sur carnet. 
+
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_5b.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_8.jpg)
 ![Interface](http://valentinsocha.fr/corinneb/medias/1805_ui_1.jpg)
