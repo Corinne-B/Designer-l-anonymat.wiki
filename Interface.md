@@ -3,6 +3,14 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 
 ***
 
+Ajout de contenu interactif —ici sur la —, permettant de convoquer la communauté (vote, sondage...)
+
+![Page d'accueil avec sondage](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_035.png)
+![Page d'accueil avec sondage](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_034.png)
+![Page d'accueil avec sondage](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_028.png)
+
+***
+
 Mockup d'interfaces.
 ![Interface basée sur les cadres et la profondeur](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0023.png)
 ![Interface sur des cadres et un fond, rappelant les papiers peints](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_0022.png)
