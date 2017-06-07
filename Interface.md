@@ -1,6 +1,14 @@
 # Interface visiteur
 Une interface d'exploration, d'errance. Travail sur une navigation dans la profondeur.
 
+
+***
+
+Interface avec ensemble de contenu
+
+
+![Interface compléte](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_Full_01.jpg)
+
 ***
 
 Ajout de contenu interactif —ici sur la page d'accueil—, permettant de convoquer la communauté (vote, sondage...)
