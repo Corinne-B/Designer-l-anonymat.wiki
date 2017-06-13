@@ -1,6 +1,11 @@
 # Interface visiteur
 Une interface d'exploration, d'errance. Travail sur une navigation dans la profondeur.
 
+***
+
+Nous avons effectué une série de tests où nous avons demandé à des gens de dessiner leurs signes selon différentes grilles que nous leur avons proposé
+
+![Motifs de signes](http://valentinsocha.fr/corinneb/medias/img/Signes_Pattern.jpg)
 
 ***
 
