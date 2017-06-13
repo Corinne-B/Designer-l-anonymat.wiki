@@ -3,7 +3,7 @@ Une interface d'exploration, d'errance. Travail sur une navigation dans la profo
 
 ***
 
-Nous avons effectué une série de tests où nous avons demandé à des gens de dessiner leurs signes selon différentes grilles que nous leur avons proposé
+Nous avons effectué une série de tests où nous avons demandé à des gens de dessiner leurs signes selon différentes grilles que nous leur avons proposé. Un test sur les articulations autour d'un contenu, ici "oui" et "non.
 
 ![Motifs de signes](http://valentinsocha.fr/corinneb/medias/img/Signes_Pattern.jpg)
 
