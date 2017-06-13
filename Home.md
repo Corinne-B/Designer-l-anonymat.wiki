@@ -18,6 +18,6 @@ Ici vous retrouverez toutes les réflexions relatives au projet.
 * [Interface](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Interface)
 
 **Sur notre production**
-* [Scénographie](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Interface)
+* [Scénographie](https://github.com/Corinne-B/Designer-l-anonymat/wiki/Sc%C3%A9nographie)
 
 Designer l'anonymat, par Quentin Laloux, Riwad Salim et Valentin Socha. École Estienne - 2017
