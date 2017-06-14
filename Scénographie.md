@@ -1,3 +1,7 @@
+# Plan (en cours)
+
+![Plan v1 scénographie](https://github.com/Corinne-B/Designer-l-anonymat/blob/master/Images/Scenographie/anonymat-sceno-v1.png)
+
 # Penser la scénographie de l'espace.
 
 
