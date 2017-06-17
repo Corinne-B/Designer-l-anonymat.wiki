@@ -13,6 +13,7 @@
 
 Mise en scène de l'espace d'exposition
 
+![Ajout d'un espace démarche open source avec des illustrations des déploiements possibles de l'objet](http://valentinsocha.fr/corinneb/medias/img/Scenographie_Illustration_003.jpg)
 ![La premiere scnenographie](http://valentinsocha.fr/corinneb/medias/img/Scenographie_Illustration_002.jpg)
 ![La premiere scnenographie](http://valentinsocha.fr/corinneb/medias/img/Scenographie_Illustration_001.jpg)
 
