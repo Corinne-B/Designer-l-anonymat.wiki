@@ -1,5 +1,11 @@
 # Interface visiteur
 Une interface d'exploration, d'errance. Travail sur une navigation dans la profondeur.
+***
+
+Développement de la maquette des pages projets détaillés.
+![](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_Contenu_Article-09.jpg)
+![](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_Contenu_Article-10.jpg)
+![](http://valentinsocha.fr/corinneb/medias/img/Design_Interface_Contenu_Article_Page%20projet.jpg)
 
 ***
 
